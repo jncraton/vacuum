@@ -18,7 +18,7 @@ Task
 
 Your task is to implement the vacuuming agent such that it is able to successfully vacuum at least houses 0 through 5. Additional houses are provided for an extra challenge and to better measure agent performance in complex environments.
 
-![](vacuum.gif)
+![](media/vacuum.gif)
 
 Warning 🔥: The vacuum hardware is somewhat limited and is unable to run continuously without overheating. There is a sensor to monitor the current `temp`. Make sure that you `rest` occasionally to prevent the device from catching fire.
 
